@@ -85,7 +85,7 @@ used by the app are listed in the app under **Settings → About → Third-party
 
 ## Support and feedback
 
-Found a bug or have an idea? Open an [issue](../../issues) and include your SoundForge EQ version
+Join the community on [Discord](https://discord.gg/zeejrR9p5u) for help, feedback and news. Found a bug or have an idea? Open an [issue](../../issues) and include your SoundForge EQ version
 (Settings → About) and Windows version.
 
 ---

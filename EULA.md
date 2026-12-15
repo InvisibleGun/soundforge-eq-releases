@@ -88,4 +88,5 @@ mandatory consumer law in your country says otherwise.
 
 ## 11. Contact
 
-Inv1sibl3Gun Studio — contact details are published on the project's releases page.
+Inv1sibl3Gun Studio — community and support: https://discord.gg/zeejrR9p5u
+Releases: https://github.com/InvisibleGun/soundforge-eq-releases/releases
